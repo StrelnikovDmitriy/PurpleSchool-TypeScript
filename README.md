@@ -1,0 +1,1 @@
+### Учебный проект по курсу "TypeScript с нул" от сайта PuirpleSchool
